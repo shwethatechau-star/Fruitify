@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fruitify - Fresh, Healthy, Delivered. Subscribe to monthly fruit bowl plans and cold-pressed juices delivered daily in Sydney. Real nutrition, real you.">
+  <meta name="author" content="Fruitify">
+  <title>Your Shopping Cart | Fruitify</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..1000;1,9..40,300..1000&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Style Sheet -->
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header id="site-header" class="scrolled">
+    <div class="header-container">
+      <a href="index.html" class="logo-container" aria-label="Fruitify Home">
+        <img src="images/logo.png" alt="Fruitify Logo" class="header-logo-img">
+        <span class="logo-text">Fruitify</span>
+      </a>
+      
+      <button class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="index.html#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="index.html#plans" class="nav-link">Monthly Plans</a></li>
+          <li><a href="index.html#selections" class="nav-link">Our Selections</a></li>
+          <li><a href="index.html#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="index.html#faq" class="nav-link">FAQ</a></li>
+          <li><a href="cart.html" class="order-cta-btn active"><i class="fa-solid fa-shopping-cart"></i> Cart <span id="cart-badge" class="cart-badge">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Cart Content Area -->
+  <main style="padding-top: 110px; min-height: 75vh; padding-bottom: 40px; position: relative;">
+    <!-- Floating background elements -->
+    <div class="floating-accent slice-strawberry" style="top: 15%; left: 88%; animation-delay: 1.5s;">🍓</div>
+    <div class="floating-accent leaf-mint" style="top: 60%; left: 3%; animation-delay: 3.5s;">🍃</div>
+    <div class="floating-accent cube-ice" style="top: 80%; left: 90%; animation-delay: 0.5s;">🧊</div>
+    <div class="floating-accent slice-lemon" style="top: 10%; left: 5%; animation-delay: 0s;">🍋</div>
+
+    <div class="section-container">
+      <div class="order-builder-card" style="margin-top: 0;">
+        <div class="order-builder-header">
+          <i class="fa-solid fa-shopping-basket" style="font-size: 3.5rem; color: var(--primary); margin-bottom: 15px; display: inline-block;"></i>
+          <h2>Your Fruitify Shopping Cart</h2>
+          <p>Review your selections, update quantities, fill out your delivery details, and send the order directly via WhatsApp.</p>
+        </div>
+
+        <!-- Empty Cart State -->
+        <div id="empty-cart-state" style="display: none; text-align: center; padding: 60px 20px;">
+          <i class="fa-solid fa-basket-shopping" style="font-size: 4.5rem; color: var(--text-muted); margin-bottom: 25px; display: inline-block;"></i>
+          <h3 style="font-size: 1.8rem; color: var(--primary-dark); margin-bottom: 10px;">Your cart is empty</h3>
+          <p style="color: var(--text-secondary); margin-bottom: 30px; font-size: 1rem; max-width: 450px; margin-left: auto; margin-right: auto;">Add a monthly nutrition subscription plan or custom cold pressed daily juices to start your healthy habit!</p>
+          <a href="index.html#plans" class="btn btn-primary">Browse Healthy Plans</a>
+        </div>
+
+        <!-- Cart Grid Content -->
+        <div id="cart-grid-content" class="order-builder-body">
+          <!-- Selection & Quantities Form -->
+          <div class="order-form-column">
+            <form id="whatsapp-order-form" onsubmit="event.preventDefault();">
+              
+              <!-- Plan Selection Slot -->
+              <div class="form-group">
+                <label><i class="fa-solid fa-calendar-days"></i> Selected Monthly Subscription Plan</label>
+                <div id="cart-plan-row" style="background-color: var(--bg-warm); border: 1px solid var(--border-color); border-radius: var(--border-radius-sm); padding: 18px 24px; display: flex; justify-content: space-between; align-items: center; min-height: 60px;">
+                  <!-- Dynamically populated or 'No subscription' state -->
+                </div>
+              </div>
+
+              <!-- Juice Quantities List -->
+              <div class="form-group">
+                <label><i class="fa-solid fa-wine-glass"></i> Daily Cold Pressed Juices (₹85/Day)</label>
+                <div class="juice-counters-list" id="cart-juice-counters">
+                  <!-- Dynamically populated juice rows -->
+                </div>
+              </div>
+
+              <!-- Delivery Details -->
+              <div class="form-row">
+                <div class="form-group col-half">
+                  <label for="cust-name">Your Name *</label>
+                  <input type="text" id="cust-name" class="form-control" placeholder="Full Name" required>
+                </div>
+                <div class="form-group col-half">
+                  <label for="cust-phone">Contact Number *</label>
+                  <input type="tel" id="cust-phone" class="form-control" placeholder="Mobile Number" required>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="cust-address">Delivery Address *</label>
+                <textarea id="cust-address" class="form-control" rows="3" placeholder="Apartment, Street Name, Suburb, City" required></textarea>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group col-half">
+                  <label for="order-start-date"><i class="fa-solid fa-calendar-day"></i> Preferred Start Date *</label>
+                  <input type="date" id="order-start-date" class="form-control" required>
+                </div>
+                <div class="form-group col-half">
+                  <label for="promo-code"><i class="fa-solid fa-ticket"></i> Promo Code (FRESH10 for 10% off)</label>
+                  <input type="text" id="promo-code" class="form-control" placeholder="Enter promo code">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group col-half">
+                  <label for="contact-whatsapp-number"><i class="fa-solid fa-square-phone"></i> Send Order To *</label>
+                  <select id="contact-whatsapp-number" class="form-control">
+                    <option value="9666108265">Primary: 9666108265</option>
+                    <option value="9550379042">Secondary: 9550379042</option>
+                  </select>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <!-- Invoice Summary -->
+          <div class="order-summary-column">
+            <div class="summary-box">
+              <h3>Order Invoice Details</h3>
+              <div class="invoice-items" id="invoice-items-container">
+                <!-- Dynamic Invoice Items -->
+              </div>
+              
+              <div class="invoice-totals">
+                <div class="total-row">
+                  <span>Monthly Subscription Total:</span>
+                  <span id="monthly-subtotal">₹0</span>
+                </div>
+                <div class="total-row">
+                  <span>Juices Daily Cost:</span>
+                  <span id="juices-subtotal">₹0 / day</span>
+                </div>
+                <div class="total-row" id="discount-row" style="display: none; color: var(--accent-red); font-weight: 600;">
+                  <span>Discount Applied (10%):</span>
+                  <span id="discount-val">-₹0</span>
+                </div>
+                <div class="total-row grand-total">
+                  <span>Estimated Monthly Total:</span>
+                  <span id="grand-total-val">₹0</span>
+                </div>
+              </div>
+              
+              <button type="button" class="btn btn-order-submit" id="submit-whatsapp-order">
+                <i class="fa-brands fa-whatsapp"></i> Send Order Via WhatsApp
+              </button>
+              <p class="summary-disclaimer">By clicking, you will be redirected to WhatsApp with your order message pre-filled. Delivery charges may apply based on location.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer id="site-footer">
+    <div class="section-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="images/logo.png" alt="Fruitify Logo" class="footer-logo-img">
+            <span>Fruitify</span>
+          </div>
+          <p class="footer-desc">Delivering freshly squeezed vitality, organic nutrient fruit bowls, and health products. Real Nutrition, Real You.</p>
+          <div class="footer-socials">
+            <a href="https://instagram.com/fruitify_lyf" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i> @fruitify_lyf</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#plans">Monthly Plans</a></li>
+            <li><a href="index.html#selections">Special Selections</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact & Deliveries</h4>
+          <p><i class="fa-solid fa-location-dot"></i> Available for Daily Morning Deliveries</p>
+          <p><i class="fa-solid fa-phone"></i> +91 9666108265</p>
+          <p><i class="fa-solid fa-phone"></i> +91 9550379042</p>
+          <p class="operating-hours"><i class="fa-regular fa-clock"></i> We serve 26 days every single month!</p>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Fruitify. All Rights Reserved. Freshly prepared, naturally delicious.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Notification -->
+  <div id="toast-notify" class="toast">
+    <i class="fa-solid id-icon"></i>
+    <span id="toast-message">Message here...</span>
+  </div>
+
+  <!-- Javascript Logic -->
+  <script src="js/app.js?v=2"></script>
+  <script src="js/cart.js?v=2"></script>
+</body>
+</html>

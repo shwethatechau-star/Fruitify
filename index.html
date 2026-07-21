@@ -1,0 +1,619 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fruitify - Fresh, Healthy, Delivered. Subscribe to monthly fruit bowl plans and cold-pressed juices delivered daily in Sydney. Real nutrition, real you.">
+  <meta name="author" content="Fruitify">
+  <title>Fruitify | Fresh Juice & Fruit Bowl Subscription</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..1000;1,9..40,300..1000&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Style Sheet -->
+  <link rel="stylesheet" href="css/style.css?v=2">
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header id="site-header">
+    <div class="header-container">
+      <a href="#" class="logo-container" aria-label="Fruitify Home">
+        <img src="images/logo.png" alt="Fruitify Logo" class="header-logo-img">
+        <span class="logo-text">Fruitify</span>
+      </a>
+      
+      <button class="menu-toggle" id="menu-toggle-btn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <nav id="nav-menu">
+        <ul>
+          <li><a href="#" class="nav-link active">Home</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#plans" class="nav-link">Monthly Plans</a></li>
+          <li><a href="#selections" class="nav-link">Our Selections</a></li>
+          <li><a href="#testimonials" class="nav-link">Testimonials</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="cart.html" class="order-cta-btn"><i class="fa-solid fa-shopping-cart"></i> Cart <span id="cart-badge" class="cart-badge">0</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-overlay"></div>
+    <!-- Floating background fruits & ice -->
+    <div class="floating-accent slice-strawberry" style="top: 20%; left: 80%; animation-delay: 0s;">🍓</div>
+    <div class="floating-accent slice-orange" style="top: 65%; left: 8%; animation-delay: 2s;">🍊</div>
+    <div class="floating-accent leaf-mint" style="top: 75%; left: 85%; animation-delay: 4s;">🍃</div>
+    <div class="floating-accent slice-apple" style="top: 15%; left: 12%; animation-delay: 1s;">🍎</div>
+    <div class="floating-accent cube-ice" style="top: 45%; left: 75%; animation-delay: 3s;">🧊</div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="fa-solid fa-seedling"></i> 100% Organic & Freshly Prepared</span>
+        <h1 class="hero-title">Real Nutrition.<br><span class="highlight-text">Real You.</span></h1>
+        <p class="hero-subtitle">Good Food, Good Mood Every Day! Get premium fruit bowls and nutrient-packed cold pressed juices delivered straight to your door.</p>
+        <div class="hero-actions">
+          <a href="#plans" class="btn btn-primary">View Monthly Plans</a>
+          <a href="#selections" class="btn btn-secondary">Explore Juices</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quality Highlights -->
+  <section id="highlights" class="highlights-section">
+    <div class="section-container">
+      <div class="highlights-grid">
+        <div class="highlight-card">
+          <div class="highlight-icon"><i class="fa-solid fa-leaf"></i></div>
+          <h3>100% Natural</h3>
+          <p>Zero artificial colors, preservatives, or concentrates. Pure fruit goodness.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon"><i class="fa-solid fa-cubes-stacked"></i></div>
+          <h3>No Added Sugar</h3>
+          <p>Naturally sweetened by nature's finest. Healthy options for pure energy.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon"><i class="fa-solid fa-blender"></i></div>
+          <h3>Freshly Prepared</h3>
+          <p>Cold pressed daily in clean facilities to preserve nutrients and enzymes.</p>
+        </div>
+        <div class="highlight-card">
+          <div class="highlight-icon"><i class="fa-solid fa-truck-ramp-box"></i></div>
+          <h3>Daily Freshness</h3>
+          <p>Delivered on schedule right to your doorstep for fresh morning nutrition.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works Section -->
+  <section id="how-it-works" class="how-it-works-section">
+    <!-- Floating background elements -->
+    <div class="floating-accent slice-kiwi" style="top: 15%; left: 88%; animation-delay: 1.5s;">🥝</div>
+    <div class="floating-accent leaf-mint" style="top: 60%; left: 3%; animation-delay: 3.5s;">🍃</div>
+    <div class="floating-accent cube-ice" style="top: 80%; left: 90%; animation-delay: 0.5s;">🧊</div>
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge">Simple & Convenient</span>
+        <h2 class="section-title">How Fruitify Works</h2>
+        <p class="section-subtitle">Get fresh daily nutrients delivered in three easy steps.</p>
+      </div>
+      <div class="how-it-works-grid">
+        <div class="step-card">
+          <div class="step-number">1</div>
+          <div class="step-icon"><i class="fa-solid fa-sliders"></i></div>
+          <h3>Customize Your Plan</h3>
+          <p>Choose your subscription bowl and select your favorite cold pressed juices to balance your weekly nutrition.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">2</div>
+          <div class="step-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3>Contactless Morning Delivery</h3>
+          <p>Our delivery partners drop off fresh, sanitised containers at your door daily before 7:30 AM.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-number">3</div>
+          <div class="step-icon"><i class="fa-solid fa-battery-three-quarters"></i></div>
+          <h3>Feel Energised & Active</h3>
+          <p>Kickstart your day with 100% natural, raw food enzymes and rich vitamins for clean, sustained energy.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Monthly Plans Section -->
+  <section id="plans" class="plans-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge">Monthly Subscriptions</span>
+        <h2 class="section-title">Our Monthly Nutrition Plans</h2>
+        <p class="section-subtitle">26 Days of fresh fruit bowls served every month. Pause or change plans anytime.</p>
+        
+        <!-- Pricing Toggle -->
+        <div class="pricing-toggle-container">
+          <span class="toggle-label active" id="label-monthly">Monthly Price</span>
+          <button class="pricing-toggle-switch" id="price-toggle-switch" aria-label="Toggle pricing mode">
+            <span class="toggle-circle"></span>
+          </button>
+          <span class="toggle-label" id="label-daily">Daily Break Down</span>
+        </div>
+      </div>
+
+      <div class="plans-grid">
+        <!-- Medium Fruit Bowl -->
+        <div class="plan-card" data-plan="medium">
+          <div class="plan-visual">
+            <img src="images/plan_medium.png" alt="Medium Fruit Bowl">
+          </div>
+          <div class="plan-header">
+            <span class="plan-badge">Popular Choice</span>
+            <h3>Medium Fruit Bowl</h3>
+            <p class="plan-desc">Perfect blend of fresh seasonal fruits & premium dry fruits.</p>
+          </div>
+          <div class="plan-price-block">
+            <div class="plan-price" data-monthly="2199" data-daily="85">
+              <span class="currency">₹</span><span class="price-val">2199</span><span class="duration">/month</span>
+            </div>
+            <p class="plan-duration-info"><i class="fa-regular fa-calendar-check"></i> 26 Days Service Every Month</p>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-circle-check"></i> Fresh seasonal sliced fruits</li>
+            <li><i class="fa-solid fa-circle-check"></i> Assorted healthy dry fruits topping</li>
+            <li><i class="fa-solid fa-circle-check"></i> Eco-friendly sanitised bowls</li>
+            <li><i class="fa-solid fa-circle-check"></i> Contactless morning delivery</li>
+          </ul>
+          <button class="btn btn-plan-select" onclick="selectItem('plan', 'Medium Fruit Bowl', 2199)">Add to Cart</button>
+        </div>
+
+        <!-- Large Fruit Bowl -->
+        <div class="plan-card featured-plan" data-plan="large">
+          <div class="plan-visual">
+            <img src="images/plan_large.png" alt="Large Fruit Bowl">
+          </div>
+          <div class="plan-header">
+            <span class="plan-badge bg-orange">Best Value</span>
+            <h3>Large Fruit Bowl</h3>
+            <p class="plan-desc">More variety, more nutrition, more freshness for the family.</p>
+          </div>
+          <div class="plan-price-block">
+            <div class="plan-price" data-monthly="2699" data-daily="104">
+              <span class="currency">₹</span><span class="price-val">2699</span><span class="duration">/month</span>
+            </div>
+            <p class="plan-duration-info"><i class="fa-regular fa-calendar-check"></i> 26 Days Service Every Month</p>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-circle-check"></i> Wide variety of rare seasonal fruits</li>
+            <li><i class="fa-solid fa-circle-check"></i> Premium walnuts, almonds & seeds</li>
+            <li><i class="fa-solid fa-circle-check"></i> Larger portion size (Ideal for 1-2 people)</li>
+            <li><i class="fa-solid fa-circle-check"></i> Free priority delivery slot</li>
+          </ul>
+          <button class="btn btn-plan-select btn-primary-alt" onclick="selectItem('plan', 'Large Fruit Bowl', 2699)">Add to Cart</button>
+        </div>
+
+        <!-- Protein Bowl -->
+        <div class="plan-card" data-plan="protein">
+          <div class="plan-visual">
+            <img src="images/plan_protein.png" alt="Protein Bowl">
+          </div>
+          <div class="plan-header">
+            <span class="plan-badge bg-purple">Fitness Focused</span>
+            <h3>Protein Bowl</h3>
+            <p class="plan-desc">High in protein. Balanced, extremely filling, and healthy.</p>
+          </div>
+          <div class="plan-price-block">
+            <div class="plan-price" data-monthly="2499" data-daily="96">
+              <span class="currency">₹</span><span class="price-val">2499</span><span class="duration">/month</span>
+            </div>
+            <p class="plan-duration-info"><i class="fa-regular fa-calendar-check"></i> 26 Days Service Every Month</p>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-circle-check"></i> Protein-rich fresh fruit cuts</li>
+            <li><i class="fa-solid fa-circle-check"></i> Mixed sprouts, nuts, and clean seeds</li>
+            <li><i class="fa-solid fa-circle-check"></i> Perfect for post-workout breakfast</li>
+            <li><i class="fa-solid fa-circle-check"></i> Energy and stamina support</li>
+          </ul>
+          <button class="btn btn-plan-select" onclick="selectItem('plan', 'Protein Bowl', 2499)">Add to Cart</button>
+        </div>
+
+        <!-- Raagi Java -->
+        <div class="plan-card" data-plan="raagi">
+          <div class="plan-visual">
+            <img src="images/plan_raagi.png" alt="Raagi Java">
+          </div>
+          <div class="plan-header">
+            <span class="plan-badge bg-brown">Traditional Wellness</span>
+            <h3>Raagi Java</h3>
+            <p class="plan-desc">Healthy & wholesome beverage. Strengthens body, keeps active.</p>
+          </div>
+          <div class="plan-price-block">
+            <div class="plan-price" data-monthly="999" data-daily="38">
+              <span class="currency">₹</span><span class="price-val">999</span><span class="duration">/month</span>
+            </div>
+            <p class="plan-duration-info"><i class="fa-regular fa-calendar-check"></i> 26 Days Service Every Month</p>
+          </div>
+          <ul class="plan-features">
+            <li><i class="fa-solid fa-circle-check"></i> Nutrient-rich finger millet beverage</li>
+            <li><i class="fa-solid fa-circle-check"></i> Rich in calcium, iron & natural fiber</li>
+            <li><i class="fa-solid fa-circle-check"></i> Served warm in premium thermal flasks</li>
+            <li><i class="fa-solid fa-circle-check"></i> Excellent for healthy digestion</li>
+          </ul>
+          <button class="btn btn-plan-select" onclick="selectItem('plan', 'Raagi Java', 999)">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Selections Section -->
+  <section id="selections" class="selections-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge">Premium Cold Pressed Juices</span>
+        <h2 class="section-title">Our Special Fruit Selections</h2>
+        <p class="section-subtitle">Specially formulated cold pressed juices target specific wellness goals.</p>
+      </div>
+
+      <!-- Floating background elements -->
+      <div class="floating-accent slice-strawberry" style="top: 10%; left: 93%; animation-delay: 1s;">🍓</div>
+      <div class="floating-accent slice-orange" style="top: 40%; left: 3%; animation-delay: 3s;">🍊</div>
+      <div class="floating-accent cube-ice" style="top: 80%; left: 94%; animation-delay: 2s;">🧊</div>
+
+      <div class="selections-grid">
+        <!-- ABC Juice -->
+        <div class="selection-card" data-juice="abc">
+          <div class="selection-visual">
+            <img class="juice-card-img" src="images/abc_juice.png" alt="Freshly Chilled ABC Juice (Apple, Beetroot, Carrot) served on ice">
+            <span class="health-badge badge-energy"><i class="fa-solid fa-bolt"></i> Energy Booster</span>
+          </div>
+          <div class="selection-details">
+            <h3>ABC Juice</h3>
+            <div class="ingredients">Apple • Beetroot • Carrot</div>
+            <p>A powerful signature blend loaded with essential vitamins to naturally supercharge your daily energy and immunity levels.</p>
+            <div class="selection-actions">
+              <button class="btn-add-juice" onclick="selectItem('juice', 'ABC Juice', 85)">Add Juice (₹85/Day)</button>
+              <button class="btn-juice-details" onclick="openNutritionModal('abc')" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- OBC Juice -->
+        <div class="selection-card" data-juice="obc">
+          <div class="selection-visual">
+            <img class="juice-card-img" src="images/obc_juice.png" alt="Freshly Chilled OBC Juice (Orange, Beetroot, Carrot) served on ice">
+            <span class="health-badge badge-detox"><i class="fa-solid fa-sparkles"></i> Detox & Refresh</span>
+          </div>
+          <div class="selection-details">
+            <h3>OBC Juice</h3>
+            <div class="ingredients">Orange • Beetroot • Carrot</div>
+            <p>A hydrating, cleansing blend rich in vitamin C and antioxidants. Designed to detoxify your body and refresh your skin glow.</p>
+            <div class="selection-actions">
+              <button class="btn-add-juice" onclick="selectItem('juice', 'OBC Juice', 85)">Add Juice (₹85/Day)</button>
+              <button class="btn-juice-details" onclick="openNutritionModal('obc')" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Papaya Juice -->
+        <div class="selection-card" data-juice="papaya">
+          <div class="selection-visual">
+            <img class="juice-card-img" src="images/papaya_juice.png" alt="Chilled Papaya Juice with ice cubes">
+            <span class="health-badge badge-digestion"><i class="fa-solid fa-heart-pulse"></i> Digestion Support</span>
+          </div>
+          <div class="selection-details">
+            <h3>Papaya Juice</h3>
+            <div class="ingredients">Naturally Sweet Papaya</div>
+            <p>Naturally sweet, digestive enzyme-rich juice. Perfect for soothing the gut system, helping digestion, and boosting vitamin A.</p>
+            <div class="selection-actions">
+              <button class="btn-add-juice" onclick="selectItem('juice', 'Papaya Juice', 85)">Add Juice (₹85/Day)</button>
+              <button class="btn-juice-details" onclick="openNutritionModal('papaya')" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mixed Fruits -->
+        <div class="selection-card" data-juice="mixed">
+          <div class="selection-visual">
+            <img class="juice-card-img" src="images/mixed_fruits_juice.png" alt="Chilled Mixed Fruits Juice in a glass with ice cubes">
+            <span class="health-badge badge-nutrition"><i class="fa-solid fa-circle-nodes"></i> Nutrition Packed</span>
+          </div>
+          <div class="selection-details">
+            <h3>Mixed Fruits Juice</h3>
+            <div class="ingredients">Handpicked Multi-Fruit Blend</div>
+            <p>A delicious, rich combination of seasonal fruits, packing a comprehensive profile of dietary fibers and multi-vitamins.</p>
+            <div class="selection-actions">
+              <button class="btn-add-juice" onclick="selectItem('juice', 'Mixed Fruits Juice', 85)">Add Juice (₹85/Day)</button>
+              <button class="btn-juice-details" onclick="openNutritionModal('mixed')" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ash Gourd -->
+        <div class="selection-card" data-juice="ash-gourd">
+          <div class="selection-visual">
+            <img class="juice-card-img" src="images/ash_gourd_juice.png" alt="Frosty chilled Ash Gourd juice on ice with fresh mint">
+            <span class="health-badge badge-cooling"><i class="fa-solid fa-snowflake"></i> Cooling & Hydrating</span>
+          </div>
+          <div class="selection-details">
+            <h3>Ash Gourd Juice</h3>
+            <div class="ingredients">Fresh Ash Gourd & Mint</div>
+            <p>An incredibly alkaline and cooling green juice. Ideal for internal hydration, weight management, and complete gut health.</p>
+            <div class="selection-actions">
+              <button class="btn-add-juice" onclick="selectItem('juice', 'Ash Gourd Juice', 85)">Add Juice (₹85/Day)</button>
+              <button class="btn-juice-details" onclick="openNutritionModal('ash-gourd')" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Beetroot -->
+        <div class="selection-card" data-juice="beetroot">
+          <div class="selection-visual">
+            <img class="juice-card-img" src="images/beetroot_juice.png" alt="Chilled purple Beetroot juice in a glass with ice cubes">
+            <span class="health-badge badge-skin"><i class="fa-solid fa-face-smile"></i> Heart & Skin Health</span>
+          </div>
+          <div class="selection-details">
+            <h3>Beetroot Juice</h3>
+            <div class="ingredients">Pure Squeezed Beetroot</div>
+            <p>Nitric oxide-rich beetroot juice, clinically linked to improved blood health, oxygen distribution, stamina, and natural skin glow.</p>
+            <div class="selection-actions">
+              <button class="btn-add-juice" onclick="selectItem('juice', 'Beetroot Juice', 85)">Add Juice (₹85/Day)</button>
+              <button class="btn-juice-details" onclick="openNutritionModal('beetroot')" type="button"><i class="fa-solid fa-circle-info"></i> Details</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Testimonials Section -->
+  <section id="testimonials" class="testimonials-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge">Success Stories</span>
+        <h2 class="section-title">Loved by Health Lovers</h2>
+        <p class="section-subtitle">Read how our subscribers have integrated Fruitify into their active lives.</p>
+      </div>
+      <div class="testimonials-slider-container">
+        <div class="testimonials-slider" id="testimonials-slider">
+          <!-- Slide 1 -->
+          <div class="testimonial-slide active">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"Switching to the Large Fruit Bowl and daily ABC juice subscription has completely changed my mornings. I no longer skip breakfast, and my gut health has improved dramatically. Highly recommended!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fa-solid fa-user-check"></i></div>
+              <div class="author-info">
+                <h4>Shwetha K.</h4>
+                <span>Software Engineer • Active Subscriber</span>
+              </div>
+            </div>
+            <span class="achievement-badge"><i class="fa-solid fa-seedling"></i> Goal: Gut Health & Digestion</span>
+          </div>
+          <!-- Slide 2 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"As a fitness enthusiast, the Protein Bowl is my absolute favorite post-workout breakfast. The seeds, sprouts, and fresh fruit mix give me natural energy without any added sugar."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fa-solid fa-user-gear"></i></div>
+              <div class="author-info">
+                <h4>Rahul M.</h4>
+                <span>Marathon Runner • Gym Enthusiast</span>
+              </div>
+            </div>
+            <span class="achievement-badge"><i class="fa-solid fa-bolt"></i> Goal: High Protein & Stamina</span>
+          </div>
+          <!-- Slide 3 -->
+          <div class="testimonial-slide">
+            <div class="testimonial-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <p class="testimonial-text">"The daily Ash Gourd juice is incredibly refreshing. It has helped reduce my acidity and keeps me hydrated throughout the hot summer days. Incredible service and prompt morning deliveries."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar"><i class="fa-solid fa-user-tie"></i></div>
+              <div class="author-info">
+                <h4>Ananya S.</h4>
+                <span>Marketing Consultant • Daily Wellness</span>
+              </div>
+            </div>
+            <span class="achievement-badge"><i class="fa-solid fa-snowflake"></i> Goal: Body Cooling & Hydration</span>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <button class="slider-btn prev-btn" id="prev-testimonial-btn" aria-label="Previous Testimonial"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="slider-dots" id="slider-dots-container"></div>
+          <button class="slider-btn next-btn" id="next-testimonial-btn" aria-label="Next Testimonial"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section -->
+  <section id="faq" class="faq-section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-badge">Got Questions?</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <p class="section-subtitle">Everything you need to know about our subscriptions and delivery service.</p>
+      </div>
+      <div class="faq-accordion-container">
+        <!-- FAQ Item 1 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What are your daily morning delivery timings?</span>
+            <i class="fa-solid fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Our delivery executives drop off containers between 6:00 AM and 7:30 AM every morning. This ensures you have your fresh fruit bowls and juices ready in time for your breakfast or morning workout.</p>
+          </div>
+        </div>
+        <!-- FAQ Item 2 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I customize the items or choose daily selections?</span>
+            <i class="fa-solid fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes, absolutely! Through our Order Builder, you can select which monthly bowl option you want and pair it with specific cold-pressed juices. If you have specific fruit allergies, you can inform us on WhatsApp, and we will customize your bowl accordingly.</p>
+          </div>
+        </div>
+        <!-- FAQ Item 3 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>How does the 26-day service plan work?</span>
+            <i class="fa-solid fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Our monthly subscriptions are structured for 26 days of deliveries (typically excluding Sundays). This gives you a balanced diet cycle and allows our kitchen team to source fresh seasonal selections each week.</p>
+          </div>
+        </div>
+        <!-- FAQ Item 4 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Can I pause my subscription if I am travelling?</span>
+            <i class="fa-solid fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Yes. You can pause or resume your subscription at any time by dropping us a message on WhatsApp. Please let us know before 6:00 PM the previous evening so we can pause preparation for the following morning. The paused days will be added to extend your subscription cycle.</p>
+          </div>
+        </div>
+        <!-- FAQ Item 5 -->
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Are there any delivery charges or hidden fees?</span>
+            <i class="fa-solid fa-plus faq-icon"></i>
+          </button>
+          <div class="faq-answer">
+            <p>Delivery is free of charge within our primary servicing zones. If you are located outside our main delivery circle, a minor distance delivery charge may apply, which will be confirmed during your order confirmation on WhatsApp.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Juice Nutrition Modal -->
+  <div id="nutrition-modal" class="modal-overlay" aria-hidden="true" role="dialog">
+    <div class="modal-content">
+      <button class="modal-close-btn" id="close-modal-btn" aria-label="Close modal">&times;</button>
+      <div class="modal-grid">
+        <div class="modal-visual-column" id="modal-visual-bg" style="padding: 0; overflow: hidden; height: 100%; position: relative;">
+          <img id="modal-juice-img" src="" alt="Chilled Juice" style="width: 100%; height: 100%; object-fit: cover; transition: var(--transition);">
+          <span class="modal-health-badge" id="modal-health-badge" style="position: absolute; bottom: 20px; left: 20px; z-index: 2;"></span>
+        </div>
+        <div class="modal-info-column">
+          <h2 id="modal-title">Juice Name</h2>
+          <div class="modal-ingredients" id="modal-ingredients">Ingredients list</div>
+          <p class="modal-desc" id="modal-desc">Juice description goes here.</p>
+          
+          <div class="nutrition-facts">
+            <h3>Nutrient Guide (Per 300ml bottle)</h3>
+            <div class="nutrient-bars">
+              <div class="nutrient-progress-group">
+                <div class="nutrient-label-row">
+                  <span>Vitamins & Minerals</span>
+                  <span id="val-vitamins">85%</span>
+                </div>
+                <div class="progress-bar-container"><div class="progress-bar" id="bar-vitamins" style="width: 85%"></div></div>
+              </div>
+              <div class="nutrient-progress-group">
+                <div class="nutrient-label-row">
+                  <span>Antioxidant Level</span>
+                  <span id="val-antioxidants">90%</span>
+                </div>
+                <div class="progress-bar-container"><div class="progress-bar" id="bar-antioxidants" style="width: 90%"></div></div>
+              </div>
+              <div class="nutrient-progress-group">
+                <div class="nutrient-label-row">
+                  <span>Natural Hydration</span>
+                  <span id="val-hydration">95%</span>
+                </div>
+                <div class="progress-bar-container"><div class="progress-bar" id="bar-hydration" style="width: 95%"></div></div>
+              </div>
+            </div>
+            <div class="calories-badge">
+              <i class="fa-solid fa-fire"></i> Energy: <span id="modal-calories">120 Cal</span>
+            </div>
+          </div>
+          
+          <button class="btn btn-primary modal-action-btn" id="modal-add-item-btn">Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer id="site-footer">
+    <div class="section-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <img src="images/logo.png" alt="Fruitify Logo" class="footer-logo-img">
+            <span>Fruitify</span>
+          </div>
+          <p class="footer-desc">Delivering freshly squeezed vitality, organic nutrient fruit bowls, and health products. Real Nutrition, Real You.</p>
+          <div class="footer-socials">
+            <a href="https://instagram.com/fruitify_lyf" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i> @fruitify_lyf</a>
+          </div>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#plans">Monthly Plans</a></li>
+            <li><a href="#selections">Special Selections</a></li>
+            <li><a href="cart.html">Shopping Cart</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact & Deliveries</h4>
+          <p><i class="fa-solid fa-location-dot"></i> Available for Daily Morning Deliveries</p>
+          <p><i class="fa-solid fa-phone"></i> +91 9666108265</p>
+          <p><i class="fa-solid fa-phone"></i> +91 9550379042</p>
+          <p class="operating-hours"><i class="fa-regular fa-clock"></i> We serve 26 days every single month!</p>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Fruitify. All Rights Reserved. Freshly prepared, naturally delicious.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast Toast Notification -->
+  <div id="toast-notify" class="toast">
+    <i class="fa-solid id-icon"></i>
+    <span id="toast-message">Message here...</span>
+  </div>
+
+  <!-- Javascript Logic -->
+  <script src="js/app.js?v=2"></script>
+</body>
+</html>
